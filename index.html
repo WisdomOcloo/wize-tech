@@ -40,15 +40,16 @@
                     </div>
                 </div>
                 
-                <div class="hidden md:flex items-center space-x-8">
+                <div class="hidden lg:flex items-center space-x-8">
                     <button onclick="scrollToSection('home')" class="nav-link text-gray-300 hover:text-primary font-medium">Home</button>
                     <button onclick="scrollToSection('about')" class="nav-link text-gray-300 hover:text-primary font-medium">About</button>
                     <button onclick="scrollToSection('services')" class="nav-link text-gray-300 hover:text-primary font-medium">Services</button>
+                    <button onclick="scrollToSection('testimonials')" class="nav-link text-gray-300 hover:text-primary font-medium">Testimonials</button>
                     <button onclick="scrollToSection('contact')" class="nav-link text-gray-300 hover:text-primary font-medium">Contact</button>
-                    <button onclick="scrollToSection('contact')" class="cta-button bg-primary hover:bg-secondary text-white px-6 py-2 rounded-full font-medium">Get Started</button>
+                    <button onclick="scrollToSection('contact')" class="cta-button bg-primary hover:bg-secondary text-white px-6 py-2 rounded-full font-medium whitespace-nowrap">Get Started</button>
                 </div>
                 
-                <div class="md:hidden flex items-center">
+                <div class="lg:hidden flex items-center">
                     <button id="mobile-menu-button" class="text-gray-300">
                         <i class="fas fa-bars text-red-500 text-xl"></i>
                     </button>                </div>
@@ -56,11 +57,12 @@
         </div>
         
         <!-- Mobile menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-dark border-t">
+        <div id="mobile-menu" class="hidden lg:hidden bg-dark border-t">
             <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
                 <button onclick="scrollToSection('home')" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-primary">Home</button>
                 <button onclick="scrollToSection('about')" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-primary">About</button>
                 <button onclick="scrollToSection('services')" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-primary">Services</button>
+                <button onclick="scrollToSection('testimonials')" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-primary">Testimonials</button>
                 <button onclick="scrollToSection('contact')" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:text-primary">Contact</button>
                 <button onclick="scrollToSection('contact')" class="w-full mt-2 cta-button bg-primary hover:bg-secondary text-white px-6 py-2 rounded-full font-medium">Get Started</button>
             </div>
@@ -113,7 +115,7 @@
                 <div>
                     <div class="relative">
                         <img src="assets/WhatsApp Image 2026-02-24 at 12.45.13 AM.jpeg" alt="About Us" class="w-full h-96 object-cover rounded-xl border-2 border-dashed border-gray-200">
-                        <div class="absolute -bottom-6 -right-6 bg-green-500 text-white p-6 rounded-lg shadow-lg">
+                        <div class="absolute -bottom-6 -right-2 sm:-right-6 bg-green-500 text-white p-6 rounded-lg shadow-lg">
                             <p class="text-3xl font-bold">A Year Plus</p>
                             <p class="text-sm">Experience</p>
                         </div>
@@ -189,174 +191,271 @@
                 </p>
             </div>
             
+            
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Service 1: Laptop Sales -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/laptop sales.jpeg" alt="Laptop Sales" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Laptop Sales</h3>
+        <p class="text-gray-600 mb-6">
+            We offer a wide range of laptops from top brands like HP, Dell, Lenovo, MacBook, Acer, and more, tailored to your specific needs.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Leading Brands</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Custom Configurations</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Expert Support</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Service 2: Data Analytics & AI -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/Data Analytics .jpeg" alt="Data Analytics and AI" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Data Analytics & AI</h3>
+        <p class="text-gray-600 mb-6">
+            Advanced analytics and artificial intelligence solutions that turn data into actionable insights.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Predictive Modeling</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Machine Learning</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Business Intelligence</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Service 3: Training in AI and Digital Skills -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/Training in AI and Digital Skills.jpg" alt="Training in AI and Digital Skills" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Training in AI and Digital Skills</h3>
+        <p class="text-gray-600 mb-6">
+            Practical, hands-on training programs equipping individuals and teams with modern AI tools and essential digital skills.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>AI Tools &amp; Prompting</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Workplace Digital Literacy</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Hands-On Coaching</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Service 4: Virtual Assistant Services -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/What is Virtual Assistant.jpeg" alt="Virtual Assistant Services" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Virtual Assistant Services</h3>
+        <p class="text-gray-600 mb-6">
+            Reliable remote administrative, scheduling, and business support services to keep your daily operations running smoothly.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Admin &amp; Inbox Management</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Calendar &amp; Task Scheduling</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Research &amp; Documentation</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Service 5: Data Bundle Sales -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/Data Bundle Sales.jpeg" alt="Data Bundle Sales" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Data Bundle Sales</h3>
+        <p class="text-gray-600 mb-6">
+            Fast, affordable, and reliable mobile internet data packages tailored for students, professionals, and businesses.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Instant Delivery</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Affordable Packages</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>All Major Networks</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Service 6: Sales of Original and Quality Smocks -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/Sales of Original and Quality Smocks.jpg" alt="Sales of Original and Quality Smocks" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Sales of Original and Quality Smocks</h3>
+        <p class="text-gray-600 mb-6">
+            Authentic, handwoven Ghanaian smocks crafted with durable fabrics and timeless traditional patterns for every occasion.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>100% Authentic Craftsmanship</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Premium Durable Fabrics</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Variety of Styles &amp; Sizes</span>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Service 7: Cyber Security -->
+    <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
+        <div class="w-full h-60 mb-6 overflow-hidden rounded-lg">
+            <img src="assets/cyber security.jpeg" alt="Cyber Security" class="w-full h-full object-contain">
+        </div>
+        <h3 class="text-xl font-bold text-dark mb-4">Cyber Security</h3>
+        <p class="text-gray-600 mb-6">
+            Comprehensive security solutions protecting your digital assets from evolving threats and vulnerabilities.
+        </p>
+        <ul class="space-y-2">
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Threat Detection</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Compliance Management</span>
+            </li>
+            <li class="flex items-center text-gray-600">
+                <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
+                <span>Security Audits</span>
+            </li>
+        </ul>
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-heading font-bold text-dark">What Our <span class="text-primary">Clients Say</span></h2>
+                <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
+                    Feedback from businesses and individuals partnering with WIZE TECH SOLUTIONS
+                </p>
+            </div>
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Service 7 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/laptop sales.jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">Laptop Sales</h3>
-                    <p class="text-gray-600 mb-6">
-                        We offer a wide range of laptops from top brands like HP, Dell, Lenovo, MacBook, Acer, and more, tailored to your specific needs.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Leading Brands</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Custom Configurations</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Expert Support</span>
-                        </li>
-                    </ul>
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-lg border border-gray-200 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="testimonial-stars flex space-x-1 text-yellow-400 shrink-0" aria-label="5 out of 5 stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic leading-relaxed">
+                            &ldquo;The installation process was smooth, and my laptop now runs smoothly. I would recommend WIZE TECH SOLUTIONS to anyone who needs their services.&rdquo;
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-100">
+                        <h3 class="text-lg font-bold text-dark">ESTHER</h3>
+                        <p class="text-sm font-medium text-primary mt-1">Software Installation</p>
+                    </div>
                 </div>
 
-                <!-- Service 4 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/Data Analytics .jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">Data Analytics & AI</h3>
-                    <p class="text-gray-600 mb-6">
-                        Advanced analytics and artificial intelligence solutions that turn data into actionable insights.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Predictive Modeling</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Machine Learning</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Business Intelligence</span>
-                        </li>
-                    </ul>
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-lg border border-gray-200 flex flex-col justify-between h-full">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="testimonial-stars flex space-x-1 text-yellow-400 shrink-0" aria-label="5 out of 5 stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic leading-relaxed">
+                            &ldquo;I love the reception and guidance I received before deciding which laptop to buy. I strongly recommend WIZE TECH SOLUTIONS to anyone looking to purchase a laptop.&rdquo;
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-100">
+                        <h3 class="text-lg font-bold text-dark">DORNEE</h3>
+                        <p class="text-sm font-medium text-primary mt-1">Laptop Purchase</p>
+                    </div>
                 </div>
-                
-                <!-- Service 2 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/mobile app development.jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">Mobile App Development</h3>
-                    <p class="text-gray-600 mb-6">
-                        Engaging cross-platform mobile applications that deliver exceptional user experiences on iOS and Android.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Native Performance</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>User-Focused Design</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>App Store Optimization</span>
-                        </li>
-                    </ul>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card bg-white rounded-xl p-8 shadow-lg border border-gray-200 flex flex-col justify-between h-full md:col-span-2 md:w-[calc(50%-1rem)] md:mx-auto lg:col-span-1 lg:w-full lg:mx-0">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="testimonial-stars flex space-x-1 text-yellow-400 shrink-0" aria-label="5 out of 5 stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <p class="text-gray-600 mb-6 italic leading-relaxed">
+                            &ldquo;They helped me analyse data for my academic research, and I really appreciated the process. They also helped me understand the results clearly. I would recommend WIZE TECH SOLUTIONS any day.&rdquo;
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-100">
+                        <h3 class="text-lg font-bold text-dark">LAURENCIA</h3>
+                        <p class="text-sm font-medium text-primary mt-1">Data Analysis</p>
+                    </div>
                 </div>
-                
-                <!-- Service 3 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/cloud services.jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">Cloud Solutions</h3>
-                    <p class="text-gray-600 mb-6">
-                        Secure, reliable cloud infrastructure and services that enhance scalability and reduce operational costs.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Hybrid Cloud Strategy</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Disaster Recovery</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Data Security</span>
-                        </li>
-                    </ul>
-                </div>
-                
-                <!-- Service 1 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/Custom Software Development.jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">Custom Software Development</h3>
-                    <p class="text-gray-600 mb-6">
-                        Tailored software solutions built from scratch to meet your specific business requirements and operational needs.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Scalable Architecture</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Modern Frameworks</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Continuous Support</span>
-                        </li>
-                    </ul>
-                </div>
-                
-                <!-- Service 6 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/WhatsApp Image 2026-02-24 at 1.14.45 AM.jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">E-commerce Solutions</h3>
-                    <p class="text-gray-600 mb-6">
-                        End-to-end e-commerce platforms that drive sales, enhance customer engagement, and streamline operations.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Payment Integration</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Inventory Management</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Customer Experience</span>
-                        </li>
-                    </ul>
-                </div>
-                
-                <!-- Service 5 -->
-                <div class="service-card bg-white rounded-xl p-8 shadow-lg transition-all duration-300">
-                    <div class="w-full h-48 mb-6 overflow-hidden rounded-lg">
-                        <img src="assets/cyber security.jpeg" alt="Service Image" class="w-full h-full object-contain">
-                    </div>                    <h3 class="text-xl font-bold text-dark mb-4">Cyber Security</h3>
-                    <p class="text-gray-600 mb-6">
-                        Comprehensive security solutions protecting your digital assets from evolving threats and vulnerabilities.
-                    </p>
-                    <ul class="space-y-2">
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Threat Detection</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Compliance Management</span>
-                        </li>
-                        <li class="flex items-center text-gray-600">
-                            <i class="fas fa-check-circle text-red-500 text-sm mr-2"></i>
-                            <span>Security Audits</span>
-                        </li>
-                    </ul>
-                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <button onclick="scrollToSection('contact')" class="cta-button bg-primary hover:bg-secondary text-white px-8 py-4 rounded-full font-semibold inline-flex items-center space-x-2">
+                    <i class="fas fa-pen-to-square"></i>
+                    <span>Leave a Review</span>
+                </button>
             </div>
         </div>
     </section>
@@ -410,13 +509,13 @@
                                 <select id="service" name="service" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent bg-white">
                                     <option value="" disabled selected>Select a service</option>
                                     <option value="Laptop Sales">Laptop Sales</option>
-                                    <option value="Data Analytics & AI">Data Analytics & AI</option>
-                                    <option value="Mobile App Development">Mobile App Development</option>
-                                    <option value="Cloud Solutions">Cloud Solutions</option>
-                                    <option value="Custom Software Development">Custom Software Development</option>
-                                    <option value="E-commerce Solutions">E-commerce Solutions</option>
+                                    <option value="Data Analytics & AI">Data Analytics &amp; AI</option>
+                                    <option value="Training in AI and Digital Skills">Training in AI and Digital Skills</option>
+                                    <option value="Virtual Assistant Services">Virtual Assistant Services</option>
+                                    <option value="Data Bundle Sales">Data Bundle Sales</option>
+                                    <option value="Sales of Original and Quality Smocks">Sales of Original and Quality Smocks</option>
                                     <option value="Cyber Security">Cyber Security</option>
-                                    <option value="Other">Other / General Inquiry</option>
+                                    <option value="Other / General Enquiry">Other / General Enquiry</option>
                                 </select>
                             </div>
                             <div>
@@ -522,13 +621,16 @@
                 
                 <div>
                     <h4 class="text-lg font-semibold mb-4">Services</h4>
-                    <ul class="space-y-2">
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">Software Development</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">Mobile Applications</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">Cloud Solutions</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">Data Analytics</a></li>
-                        <li><a href="#" class="text-gray-400 hover:text-white transition">Cyber Security</a></li>
-                    </ul>
+                  
+<ul class="space-y-3">
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Laptop Sales</a></li>
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Data Analytics &amp; AI</a></li>
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Training in AI and Digital Skills</a></li>
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Virtual Assistant Services</a></li>
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Data Bundle Sales</a></li>
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Sales of Original and Quality Smocks</a></li>
+    <li><a href="#services" class="text-gray-400 hover:text-white transition-colors">Cyber Security</a></li>
+</ul>
                 </div>
                 
                 <div>
@@ -560,11 +662,11 @@
     </footer>
 
     <script src="js/main.js"></script>
-<script src="main.js"></script>
 <!-- WhatsApp Floating Button -->
-<a href="https://wa.me/233241449090?text=Hello%20WIZE%20TECH%20SOLUTIONS,%20I%20would%20like%20to%20make%20an%20enquiry."
+<a id="whatsapp-float"
+   href="https://wa.me/233241449090?text=Hello%20WIZE%20TECH%20SOLUTIONS,%20I%20would%20like%20to%20make%20an%20enquiry."
    target="_blank"
-   class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-transform z-50"
+   class="fixed bottom-6 right-6 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-lg hover:scale-110 transition-all duration-300 z-50"
    aria-label="Chat with us on WhatsApp">
 
   <i class="fab fa-whatsapp text-3xl"></i>
